@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="bhanupuri">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bhanpuri TV &mdash; Android TV &amp; Backend Case Study</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="wordmark" href="./index.html">
+        <span class="wordmark-mark"></span>
+        <span>Bhanpuri TV</span>
+      </a>
+      <nav class="nav">
+        <a href="./index.html">Overview</a>
+        <a class="active" href="./bhanupuri-tv.html">Bhanpuri TV</a>
+        <a href="./netledger.html">NetLedger</a>
+        <a href="./zapshare.html">ZapShare</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero reveal">
+      <div class="eyebrow mono">01 &bull; Android TV &amp; Node.js Backend</div>
+      <h1 class="serif">Cinema-grade OTT discovery &amp; Live TV built for the living room.</h1>
+      <p class="hero-lead">
+        Bhanpuri TV unifies package-gated Live TV channels with verified India OTT deep-links (Netflix, Prime Video, JioHotstar, ZEE5, SonyLIV, Aha, FanCode), typo-tolerant search, custom recommendations, and clickable Cast Person filmographies.
+      </p>
+      <div class="btn-row" style="margin-bottom: 26px;">
+        <a class="cta" href="./downloads/bhanupuri-tv.apk" download style="background:#e50914;color:#fff;">
+          Download Bhanpuri TV Release APK (9.4 MB) &darr;
+        </a>
+      </div>
+      <div class="meta-strip">
+        <div class="meta-item"><div class="k mono">Frontend</div><div class="v">Kotlin, Compose TV, Leanback, Media3</div></div>
+        <div class="meta-item"><div class="k mono">Backend</div><div class="v">Node.js, Express, PostgreSQL, PM2</div></div>
+        <div class="meta-item"><div class="k mono">Catalog</div><div class="v">TMDB + JustWatch IN + MOTN</div></div>
+        <div class="meta-item"><div class="k mono">Release</div><div class="v">Google Play (targetSdk 36, R8)</div></div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-head">
+        <div>
+          <h2 class="serif">Engineering Highlights</h2>
+        </div>
+        <p>Built to run smoothly on low-RAM Android TV boxes and a 1 GB Oracle Cloud backend VM.</p>
+      </div>
+      <div class="pillars">
+        <div class="pillar">
+          <span class="mono">60 FPS UI</span>
+          <h3>Leanback + Compose Hybrid</h3>
+          <p>Custom VerticalGridView &amp; elastic row transitions paired with StackBlur ambient detail screens and D-pad focus safety.</p>
+        </div>
+        <div class="pillar">
+          <span class="mono">Search &amp; Recs</span>
+          <h3>Fuzzy + TMDB Enrichment</h3>
+          <p>Levenshtein/token fallback across PostgreSQL snapshots plus live <code>/recommendations</code> and <code>/person</code> cast APIs.</p>
+        </div>
+        <div class="pillar">
+          <span class="mono">Entitlements</span>
+          <h3>Multi-TV Pairing (Up to 6)</h3>
+          <p>JWT sessions synced with NetLedger packs (Base FTA vs. OTT-enabled) and canonical SVG/PNG provider branding.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-head">
+        <div><h2 class="serif">TV Screens</h2></div>
+        <p>Click any screenshot to inspect full-screen (arrow keys to browse).</p>
+      </div>
+      <div class="gallery">
+        <article class="shot">
+          <div class="shot-img"><img src="./assets/tv_login.png" alt="TV Sign In" loading="lazy" /></div>
+          <div class="shot-cap"><h3>01 &bull; Welcome &amp; Sign-In</h3><p>Initial Android TV entry screen with subscriber authentication and up to 6 paired TVs.</p></div>
+        </article>
+        <article class="shot">
+          <div class="shot-img"><img src="./assets/tv_login_form.png" alt="TV Login Form" loading="lazy" /></div>
+          <div class="shot-cap"><h3>02 &bull; Login Form &amp; Pairing</h3><p>TV-friendly credential entry synced with NetLedger subscriber accounts.</p></div>
+        </article>
+        <article class="shot">
+          <div class="shot-img"><img src="./assets/tv_home.png" alt="TV Home" loading="lazy" /></div>
+          <div class="shot-cap"><h3>03 &bull; Home &amp; New Releases Hero</h3><p>Daily 5 AM IST JustWatch + TMDB hero banner above curated Leanback rails.</p></div>
+        </article>
+        <article class="shot">
+          <div class="shot-img"><img src="./assets/tv_livetv.png" alt="Live TV" loading="lazy" /></div>
+          <div class="shot-cap"><h3>04 &bull; Live TV &amp; EPG</h3><p>Package-filtered live channels with fast Media3 / ExoPlayer switching.</p></div>
+        </article>
+        <article class="shot">
+          <div class="shot-img"><img src="./assets/tv_movies.png" alt="Movies Page" loading="lazy" /></div>
+          <div class="shot-cap"><h3>05 &bull; Movies Discovery</h3><p>Regional Indian language rails and trending OTT catalog.</p></div>
+        </article>
+        <article class="shot">
+          <div class="shot-img"><img src="./assets/tv_movie_detail.png" alt="Movie Detail" loading="lazy" /></div>
+          <div class="shot-cap"><h3>06 &bull; Movie Detail &amp; Cast Row</h3><p>TMDB artwork, ambient StackBlur, OTT Watch Now button, and clickable Cast filmographies.</p></div>
+        </article>
+        <article class="shot">
+          <div class="shot-img"><img src="./assets/tv_series.png" alt="Series Page" loading="lazy" /></div>
+          <div class="shot-cap"><h3>07 &bull; Series &amp; Episodes</h3><p>Season/episode browser with direct OTT deep-link launch.</p></div>
+        </article>
+        <article class="shot">
+          <div class="shot-img"><img src="./assets/tv_apps.png" alt="OTT Launcher Hub" loading="lazy" /></div>
+          <div class="shot-cap"><h3>08 &bull; OTT Launcher Hub</h3><p>Unified launcher for Netflix, Prime Video, JioHotstar, ZEE5, SonyLIV, Aha, and FanCode.</p></div>
+        </article>
+        <article class="shot">
+          <div class="shot-img"><img src="./assets/tv_ott_redirect.png" alt="OTT Deep-Link Redirection" loading="lazy" /></div>
+          <div class="shot-cap"><h3>09 &bull; OTT Deep-Link Handoff</h3><p>Guided launch into official installed OTT TV applications.</p></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <a href="./index.html">&larr; All Projects</a>
+    <a href="./netledger.html">Next: NetLedger &rarr;</a>
+  </footer>
+
+  <dialog id="lightbox">
+    <div class="lb-top">
+      <strong id="lbTitle"></strong>
+      <div class="lb-actions">
+        <button class="lb-btn" id="lbPrev" type="button">&larr; Prev</button>
+        <button class="lb-btn" id="lbNext" type="button">Next &rarr;</button>
+        <button class="lb-btn" id="lbClose" type="button">Close (Esc)</button>
+      </div>
+    </div>
+    <div class="lb-stage"><img id="lbImg" src="" alt="" /></div>
+    <div class="lb-bottom" id="lbDesc"></div>
+  </dialog>
+
+  <script src="./app.js"></script>
+</body>
+</html>

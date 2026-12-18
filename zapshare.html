@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="zapshare">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZapShare &mdash; Cross-Platform P2P, Audio &amp; Cast Case Study</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="wordmark" href="./index.html">
+        <span class="wordmark-mark"></span>
+        <span>ZapShare</span>
+      </a>
+      <nav class="nav">
+        <a href="./index.html">Overview</a>
+        <a href="./bhanupuri-tv.html">Bhanpuri TV</a>
+        <a href="./netledger.html">NetLedger</a>
+        <a class="active" href="./zapshare.html">ZapShare</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero reveal">
+      <div class="eyebrow mono">03 &bull; Flutter Cross-Platform Utility</div>
+      <h1 class="serif">Instant Wi-Fi &amp; cloud sharing, encrypted clipboard sync, and live audio cast.</h1>
+      <p class="hero-lead">
+        ZapShare is a cross-platform Flutter application targeting Android, Android TV, and Windows Desktop. It combines local Wi-Fi radar discovery, cloud relay transfers, end-to-end encrypted clipboard sync, WebRTC screen mirroring &amp; system audio streaming, and a configurable HTTP Web Receive server.
+      </p>
+      <div class="btn-row" style="margin-bottom: 26px;">
+        <a class="cta" href="./downloads/zapshare.apk" download style="background:#facc15;color:#0b0b0c;">
+          Download Latest Release APK &darr;
+        </a>
+        <a class="cta secondary" href="https://github.com/Vishal4051M/ZapShare" target="_blank" rel="noopener">
+          View Source on GitHub &nearr;
+        </a>
+      </div>
+      <div class="meta-strip">
+        <div class="meta-item"><div class="k mono">Framework</div><div class="v">Flutter (Dart 3.7) + BLoC</div></div>
+        <div class="meta-item"><div class="k mono">Cast &amp; Media</div><div class="v">WebRTC + MediaKit (MPV)</div></div>
+        <div class="meta-item"><div class="k mono">Discovery &amp; IO</div><div class="v">Native BLE, Wi-Fi, SAF, Configurable HTTP</div></div>
+        <div class="meta-item"><div class="k mono">Cloud &amp; Security</div><div class="v">Firebase (Auth/RTDB/Storage) + AES</div></div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-head">
+        <div><h2 class="serif">Architecture &amp; Stack</h2></div>
+        <p>Engineered for zero-setup device-to-device, browser, and TV transfers.</p>
+      </div>
+      <div class="pillars">
+        <div class="pillar">
+          <span class="mono">Flutter + BLoC</span>
+          <h3>Multi-Platform Core</h3>
+          <p>Single Dart 3.7 codebase with <code>flutter_bloc</code> state management, targeting Android, Android TV, and Windows (<code>window_manager</code>, <code>tray_manager</code>).</p>
+        </div>
+        <div class="pillar">
+          <span class="mono">WebRTC &amp; MediaKit</span>
+          <h3>Audio Share &amp; Screen Mirror</h3>
+          <p>Low-latency WebRTC streaming for system audio, microphone, and screen mirroring alongside <code>media_kit</code> hardware-decoded playback.</p>
+        </div>
+        <div class="pillar">
+          <span class="mono">Configurable HTTP</span>
+          <h3>Web Receive &amp; QR Bridge</h3>
+          <p>Built-in HTTP server with configurable ports, share codes, and <code>qr_flutter</code> pairing so any browser can send/receive without installing an app.</p>
+        </div>
+        <div class="pillar">
+          <span class="mono">Firebase + AES</span>
+          <h3>Cloud &amp; Clipboard Sync</h3>
+          <p>AES-encrypted clipboard sync and cloud file relay backed by Firebase Auth, Realtime Database, Storage, and FCM.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-head">
+        <div><h2 class="serif">App Screens</h2></div>
+        <p>Click any screen to inspect full-size (arrow keys to browse).</p>
+      </div>
+      <div class="gallery portrait">
+        <article class="shot">
+          <div class="shot-img"><img src="./assets/Zapshare/Screenshot_20261218-112457.png" alt="ZapShare Wi-Fi Dashboard" loading="lazy" /></div>
+          <div class="shot-cap"><h3>Dashboard &amp; Clipboard</h3><p>Send, Receive, History, Cast, and E2E Clipboard Sync in Wi-Fi mode.</p></div>
+        </article>
+        <article class="shot">
+          <div class="shot-img"><img src="./assets/Zapshare/Screenshot_20261218-112500.png" alt="ZapShare Cloud Mode" loading="lazy" /></div>
+          <div class="shot-cap"><h3>Cloud Transfer Mode</h3><p>One-tap toggle from local Wi-Fi to Cloud file sharing and Cloud Cast.</p></div>
+        </article>
+        <article class="shot">
+          <div class="shot-img"><img src="./assets/Zapshare/Screenshot_20261218-112512.png" alt="Share Files Radar" loading="lazy" /></div>
+          <div class="shot-cap"><h3>Nearby Radar Discovery</h3><p>Live device radar detecting nearby receivers like webOS TV with share code &amp; QR.</p></div>
+        </article>
+        <article class="shot">
+          <div class="shot-img"><img src="./assets/Zapshare/Screenshot_20261218-112526.png" alt="Audio Share" loading="lazy" /></div>
+          <div class="shot-cap"><h3>System Audio Share</h3><p>Broadcast system audio or microphone over the local network.</p></div>
+        </article>
+        <article class="shot">
+          <div class="shot-img"><img src="./assets/Zapshare/Screenshot_20261218-112531.png" alt="Screen Mirror" loading="lazy" /></div>
+          <div class="shot-cap"><h3>Screen Mirror</h3><p>Tap any discovered receiver to mirror your device display.</p></div>
+        </article>
+        <article class="shot">
+          <div class="shot-img"><img src="./assets/Zapshare/Screenshot_20261218-112545.png" alt="Web Receive" loading="lazy" /></div>
+          <div class="shot-cap"><h3>Web Receive Server</h3><p>Configurable local HTTP server with share code and QR pairing for browser transfers.</p></div>
+        </article>
+        <article class="shot">
+          <div class="shot-img"><img src="./assets/Zapshare/Screenshot_20261218-112551.png" alt="ZapShare Settings" loading="lazy" /></div>
+          <div class="shot-cap"><h3>Identity &amp; Discovery</h3><p>Account profile, device name, and auto-discovery controls.</p></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <a href="./netledger.html">&larr; Prev: NetLedger</a>
+    <a href="./index.html">Back to Overview &rarr;</a>
+  </footer>
+
+  <dialog id="lightbox">
+    <div class="lb-top">
+      <strong id="lbTitle"></strong>
+      <div class="lb-actions">
+        <button class="lb-btn" id="lbPrev" type="button">&larr; Prev</button>
+        <button class="lb-btn" id="lbNext" type="button">Next &rarr;</button>
+        <button class="lb-btn" id="lbClose" type="button">Close (Esc)</button>
+      </div>
+    </div>
+    <div class="lb-stage"><img id="lbImg" src="" alt="" /></div>
+    <div class="lb-bottom" id="lbDesc"></div>
+  </dialog>
+
+  <script src="./app.js"></script>
+</body>
+</html>
